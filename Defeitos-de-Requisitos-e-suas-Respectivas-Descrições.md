@@ -1,4 +1,4 @@
-                                 **Defeitos de Requisitos e suas Respectivas Descrições**
+                          Defeitos de Requisitos e suas Respectivas Descrições - [Shull 1998]
 
 _Omissão_ - Deve-se à omissão ou negligência de alguma informação necessária ao desenvolvimento do software.
 
@@ -8,7 +8,10 @@ _Fato incorreto_ - Informações dos artefatos do sistema que são contraditóri
 
 _Inconsistência_ - Ocorre quando duas ou mais informações são contraditórias entre si.
 
-_Informação estranha_ - Informação desnecessária incluída nos requisitos do software que esta sendo desenvolvido
+_Informação estranha_ - Informação desnecessária incluída nos requisitos do software que esta sendo desenvolvido.
+
+
+
 
 
 	
