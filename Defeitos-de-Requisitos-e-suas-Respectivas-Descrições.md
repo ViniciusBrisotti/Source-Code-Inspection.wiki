@@ -1,4 +1,3 @@
-                          Defeitos de Requisitos e suas Respectivas Descrições - [Shull 1998]
 
 _Omissão_ - Deve-se à omissão ou negligência de alguma informação necessária ao desenvolvimento do software.
 
